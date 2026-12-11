@@ -424,7 +424,7 @@ func handleJobExecution(j job.Job, executionOptions job.ExecutionOptions, env En
 	}
 
 	if !env.DryRun {
-		logError := logJobExecution(id, j, err, "" /* TODO */)
+		logError := logJobExecution(id, j, jobErr, "" /* TODO */)
 		if logError != nil {
 			return logError
 		}
